@@ -46,7 +46,7 @@ export default function StructuredData() {
     url: siteUrl,
     image: `${siteUrl}/images/og-image.jpg`,
     description:
-      "Commercial, institutional, and hospitality audio system planning, equipment supply, and setup coordination headquartered at Chandni Chowk, Delhi.",
+      "Commercial, institutional, and hospitality audio system planning, equipment supply, and set-up coordination headquartered at Chandni Chowk, Delhi.",
     address: {
       "@type": "PostalAddress",
       streetAddress: SITE_CONFIG.address.street,

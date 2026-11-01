@@ -193,14 +193,14 @@ export default function NarrativeParallaxSection() {
     {
       num: "01",
       title: "Venue layout and Speaker placements",
-      body: "From lecture halls to religious places, we choose the right speakers(walls, ceiling or floor) that fit your space perfectly, Balanced sound, No Visual clutter.",
+      body: "From lecture halls to religious places, we choose the right speakers(walls, ceiling or floor) that fit your space perfectly. Balanced sound, No Visual clutter.",
       spec: "PLACEMENT: WALL / CEILING / FLOOR",
       badge: "SPATIAL ALIGNMENT",
     },
     {
       num: "02",
-      title: "Active and passive sound system 'setup'",
-      body: "Whether your space needs self-powered speakers or a central amplifier with passive speakers, we choose the best performance 'Setup' for the commercial venue.",
+      title: "Active and passive sound system set-up",
+      body: "Whether your space needs self-powered speakers or a central amplifier with passive speakers, we choose the best performance set-up for the commercial.",
       spec: "TOPOLOGY: ACTIVE & PASSIVE",
       badge: "POWER MATCHING",
     },
@@ -323,7 +323,7 @@ export default function NarrativeParallaxSection() {
                 marginBottom: "2.25rem",
               }}
             >
-              An auditorium, a school classroom, a hotel conference or a banquet hall, and a prayer hall, etc do not share the same audio requirements. The right solution begins with understanding the space, is where the perfect sound begins.
+              An auditorium, a school classroom, a hotel conference, a banquet hall, a hospital, a shopping mall, metro station, and a prayer hall, etc do not share the same audio requirements. The right solution begins with understanding the space, is where the perfect sound begins.
             </p>
 
             <div
@@ -334,7 +334,7 @@ export default function NarrativeParallaxSection() {
               }}
             >
               <p style={{ fontSize: "1rem", color: "#A8A8A8", lineHeight: 1.65 }}>
-                We study your physical space, plan your speaker options and sound requirements, Before recommending any product from our verified distributor network.
+                We study your physical space, your layout, speaker options and sound requirements, Before recommending any product from our verified distributor network.
               </p>
             </div>
           </div>

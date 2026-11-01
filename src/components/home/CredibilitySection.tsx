@@ -59,17 +59,17 @@ export default function CredibilitySection() {
     },
     {
       num: "02",
-      title: "Requirement Based On Setup Plan",
+      title: "Requirement Based On Set-Up Plan",
       tag: "CUSTOM SIZING",
       description:
         "We design systems around physical room layout, audience coverage, and operational workflow. Every quotation is planned after checking your venue dimensions and your purpose.",
     },
     {
       num: "03",
-      title: "Transparent Quotations & Organised Setup",
+      title: "Transparent Quotations & Organised Set-Up",
       tag: "DELIBERATE HANDOVER",
       description:
-        "Clear list of products with scheduled delivery, organised installations, and operational training as applicable to the requirement.",
+        "Clear list of products with on-time delivery, organised installations, and operational training as applicable to the requirement.",
     },
   ];
 

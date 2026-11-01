@@ -229,7 +229,7 @@ export default function SolutionsPage() {
                 Professional audio equipment and complete systems
               </h2>
               <p style={{ fontSize: "1.05rem", color: "#A8A8A8", lineHeight: 1.65 }}>
-                Modern Audio supplies and setup digital and analog system ranging from single-channel units to multi-zone live setups. All categories below reflect our stated portfolio.
+                Modern Audio supplies and set-up digital and analog system ranging from single-channel units to multi-zone live set-ups. All categories below reflect our stated portfolio.
               </p>
             </div>
 

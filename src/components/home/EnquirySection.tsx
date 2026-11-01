@@ -128,7 +128,7 @@ export default function EnquirySection({
               setEquipmentPrefill(matchedEquip.name);
               setFormData((prev) => ({
                 ...prev,
-                requirement: prev.requirement || `Inquiring about ${matchedEquip.name} (${matchedEquip.scope}) setup.`,
+                requirement: prev.requirement || `Inquiring about ${matchedEquip.name} (${matchedEquip.scope}) set-up.`,
               }));
             }
           }
@@ -295,7 +295,7 @@ export default function EnquirySection({
               lineHeight: 1.6,
             }}
           >
-            Share your room dimensions, venue type, layout plan and requirements with our experienced technical team for an honest evaluation and setup plan.
+            Share your room dimensions, venue type, layout plan and requirements with our experienced technical team for an honest evaluation and set-up plan.
           </p>
         </div>
       )}

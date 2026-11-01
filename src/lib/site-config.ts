@@ -154,7 +154,7 @@ export const SITE_CONFIG = {
     projectGallery: [] as { title: string; venueType: string; imageUrl: string; location: string }[],
     // TODO: Confirm official brand nomenclature for Pioneer Pitch Controls setups with client
     pioneerPitchControlsNote:
-      "TODO: Source specifies 'Pioneer Pitch Controls setups'. Confirm exact model lines and official nomenclature with client.",
+      "TODO: Source specifies 'Pioneer Pitch Controls set-ups'. Confirm exact model lines and official nomenclature with client.",
   },
 
   // Qualified brand network statement
@@ -200,15 +200,15 @@ export const SITE_CONFIG = {
       image: "/images/equipment-speakers.jpg",
       imageAlt: "Wall-mounted and flush ceiling architectural speakers for institutional sound",
       characteristics: [
-        "Wall-mounted speaker setups",
-        "Ceiling-mounted speaker setups",
-        "Floor-mounted speaker setups",
+        "Wall-mounted speaker set-ups",
+        "Ceiling-mounted speaker set-ups",
+        "Floor-mounted speaker set-ups",
         "All-weather speakers",
         "Waterproof speakers",
         "Garden speakers",
       ],
       description:
-        "Complete indoor and outdoor speaker systems across active (powered) and passive setups, for wall mounting, ceiling placement, and floor installations.",
+        "Complete indoor and outdoor speaker systems across active (powered) and passive set-ups, for wall mounting, ceiling placement, and floor installations.",
       typicalSetups: ["Wall-mount speaker arrays", "Ceiling speaker networks", "Floor-standing systems"],
     },
     {
@@ -240,7 +240,7 @@ export const SITE_CONFIG = {
       ],
       description:
         "Digital and analog mixing consoles supporting multiple input/output channels with built-in digital echo, delay, and reverb options for clear and balanced sound.",
-      typicalSetups: ["Auditorium mixing consoles", "Live-stage performance mixers", "Multi-input routing setups"],
+      typicalSetups: ["Auditorium mixing consoles", "Live-stage performance mixers", "Multi-input routing set-ups"],
     },
     {
       id: "sound-processors",
@@ -250,7 +250,7 @@ export const SITE_CONFIG = {
       imageAlt: "Digital audio signal processors with integrated automated feedback destroyers",
       characteristics: ["Integrated feedback destroyers", "Signal stability management"],
       description:
-        "Digital and analog signal processors equipped with feedback destroyers to eliminate howling, protect loudspeakers, and maintain clean system stability for maintaining 'सुर and ताल' of every sound setup.",
+        "Digital and analog signal processors equipped with feedback destroyers to eliminate howling, protect loudspeakers, and maintain clean system stability. For maintaining 'सुर & ताल' of every sound.",
       typicalSetups: ["Feedback elimination", "Signal balancing", "System protection routing"],
     },
     {
@@ -270,7 +270,7 @@ export const SITE_CONFIG = {
       scope: "Active & Passive",
       image: "/images/equipment-line-array.jpg",
       imageAlt: "Curved stage line array speaker arrays and live DJ performance sound systems",
-      characteristics: ["Line array setups", "Pioneer Pitch Controls setups", "Live-stage DJ setups", "Snake cable multicore"],
+      characteristics: ["Line array set-ups", "Pioneer Pitch Controls set-ups", "Live-stage DJ set-ups", "Snake cable multicore"],
       description:
         "Full-format live performance and venue sound systems including curved line arrays, stage monitoring, DJ consoles with pitch controls, and multi-channel snake cabling.",
       typicalSetups: ["Auditorium line arrays", "Discotheque live sound", "DJ booth audio systems"],
@@ -278,12 +278,12 @@ export const SITE_CONFIG = {
     {
       id: "kitchen-talkback",
       name: "Talkback Systems",
-      scope: "Dedicated Commercial Voice Setup",
+      scope: "Dedicated Commercial Voice Set-up",
       image: "/images/equipment-kitchen-talkback.jpg",
       imageAlt: "Two-way commercial kitchen talkback intercom station for restaurants and hotels",
       characteristics: ["Two-way service talkback", "High-noise station clarity", "Durable interface stations"],
       description:
-        "Dedicated commercial talkback sound systems designed for shopping malls, restaurants, dining facilities, schools, colleges, hospitality, kitchens, etc to ensure instant communication between the representative and the client.",
+        "Dedicated commercial talkback sound systems designed for shopping malls, restaurants, dining facilities, schools, colleges, hospitality, kitchens, etc to ensure instant communication between 'the representative' and 'the client'.",
       typicalSetups: ["Kitchen pass talkback", "Service-to-prep communication", "Hospitality intercom routing"],
     },
     {
@@ -293,10 +293,10 @@ export const SITE_CONFIG = {
       image: "/images/equipment-cabling.jpg",
       imageAlt: "Balanced microphone cabling, high-gauge speaker lines, and stage multicore snake cables",
       characteristics: [
-        "Speaker wire setups",
-        "Microphone cable setups",
-        "Snake cable multicore setups",
-        "HD connection setups",
+        "Speaker wire set-ups",
+        "Microphone cable set-ups",
+        "Snake cable multicore set-ups",
+        "HD connection set-ups",
       ],
       description:
         "Commercial-grade audio cabling infrastructure including balanced microphone lines, high-gauge speaker wiring, multi-channel stage snakes, and HD connection links.",
@@ -313,21 +313,21 @@ export const SITE_CONFIG = {
       tagline: "High-capacity venues requiring structured sound and stage management",
       headline: "Complete audio systems tailored for large auditoriums, cultural theatres, and multi-purpose halls.",
       description:
-        "Auditorium setups require perfect sound delivery from stage to the last row. Modern Audio coordinates line array setups, wall and ceiling speakers, stage monitoring, mixing consoles, podium setups, wireless and stage microphones, snake cables, and HD connections for high-capacity live performance.",
+        "Auditorium set-ups require perfect sound delivery from stage to the last row. Modern Audio coordinates line array set-ups, wall and ceiling speakers, stage monitoring, mixing consoles, podium set-ups, wireless and stage microphones, snake cables, and HD connections for high-capacity live performance.",
       image: "/images/event-public-space.jpg",
       imageAlt: "Grand tiered performance auditorium with suspended line array sound system clusters and stage acoustics",
       href: "/solutions/auditorium-sound-system-delhi",
       systemScope: "Digital & Analog · Active & Passive",
       configurations: [
-        "Line array setups",
+        "Line array set-ups",
         "Wall-mount & ceiling-mount speakers",
-        "Stage monitor setups",
-        "Mixing console setups",
-        "Podium system setups",
-        "Wireless & wired microphone setups",
-        "Stage microphone setups",
-        "Snake cable setups",
-        "HD connections setups",
+        "Stage monitor set-ups",
+        "Mixing console set-ups",
+        "Podium system set-ups",
+        "Wireless & wired microphone set-ups",
+        "Stage microphone set-ups",
+        "Snake cable set-ups",
+        "HD connections set-ups",
       ],
       relatedSlugs: ["school-college-audio-systems", "hotel-banquet-audio-systems", "shopping-mall-public-address-system"],
       metaTitle: "Auditorium Sound System in Delhi, NCR & Pan India | Modern Audio Co.",
@@ -351,13 +351,13 @@ export const SITE_CONFIG = {
       tagline: "Campus broadcasting, classroom talkback, and multi-zone distribution",
       headline: "Reliable educational sound systems for classrooms, academic halls, and campus administration.",
       description:
-        "Educational environments need clear speech delivery and fast communication. Serving K-12 institutions, private academies, and university campuses, Modern Audio setup classroom audio, centralized campus broadcasting systems, independent zonal controls, and two-way talkback systems.",
+        "Educational environments need clear speech delivery and fast communication. Serving K-12 institutions, private academies, and university campuses, Modern Audio set-up classroom audio, centralized campus broadcasting systems, independent zonal controls, and two-way talkback systems.",
       image: "/images/space-education.jpg",
       imageAlt: "Educational lecture hall and campus facility equipped with zoned public address and talkback systems",
       href: "/solutions/school-college-audio-systems",
       systemScope: "Digital & Analog",
       configurations: [
-        "Classroom audio setups",
+        "Classroom audio set-ups",
         "Broadcasting systems",
         "Zonal distribution systems",
         "Talkback systems",
@@ -370,7 +370,7 @@ export const SITE_CONFIG = {
       faqs: [
         {
           q: "Can campus broadcasting be segmented by wing or grade?",
-          a: "Yes. Our multi-zone distribution setups allow administrators to broadcast announcements campus-wide or route audio strictly to individual wings, floors, or outdoor assembly grounds.",
+          a: "Yes. Our multi-zone distribution set-ups allow administrators to broadcast announcements campus-wide or route audio strictly to individual wings, floors, or outdoor assembly grounds.",
         },
       ],
     },
@@ -390,14 +390,14 @@ export const SITE_CONFIG = {
         "Meeting hall sound systems",
         "Banquet audio distribution",
         "Tabletop conference systems",
-        "Lapel & collar microphone setups",
+        "Lapel & collar microphone set-ups",
         "Ceiling speaker networks",
         "Outdoor areas (garden & pool areas)",
       ],
       relatedSlugs: ["restaurant-cafe-kitchen-talkback-system", "auditorium-sound-system-delhi", "shopping-mall-public-address-system"],
       metaTitle: "Hotel & Banquet Audio Systems Delhi, NCR & Pan India | Modern Audio Co.",
       metaDescription:
-        "Meeting hall acoustics, banquet sound systems, conference microphone setups, and ceiling speaker distribution for hotels in Delhi, NCR & Pan India.",
+        "Meeting hall acoustics, banquet sound systems, conference microphone set-ups, and ceiling speaker distribution for hotels in Delhi, NCR & Pan India.",
       faqs: [
         {
           q: "Can hotel banquet audio be partitioned when dividing halls?",
@@ -412,13 +412,13 @@ export const SITE_CONFIG = {
       tagline: "High-volume public address, multi-floor routing, and background music",
       headline: "Multi-zone public address systems engineered for multi-level retail complexes.",
       description:
-        "Commercial shopping malls require consistent, fatigue-free background music alongside intelligible voice paging across entire mall area. We setup high-channel distribution amplifiers, ceiling and pendant speakers, emergency microphone stations, and floor-by-floor zoning.",
+        "Commercial shopping malls require consistent, fatigue-free background music alongside intelligible voice paging across entire mall area. We set-up high-channel distribution amplifiers, ceiling and pendant speakers, emergency microphone stations, and floor-by-floor zoning.",
       image: "/images/shopping-mall-atrium.jpg",
       imageAlt: "Multi-level commercial shopping mall atrium with zoned background music distribution and emergency paging horns",
       href: "/solutions/shopping-mall-public-address-system",
       systemScope: "Multi-Zone Digital Distribution",
       configurations: [
-        "Public address announcement setups",
+        "Public address announcement set-ups",
         "Multi-floor background music routing",
         "Atrium high-ceiling speaker arrays",
         "Central control desk routing",
@@ -442,7 +442,7 @@ export const SITE_CONFIG = {
       tagline: "Clear paging, emergency announcements, and nurse station talkback",
       headline: "Mission-critical paging and announcement systems for healthcare campuses.",
       description:
-        "Healthcare facilities rely on round-the-clock voice clarity without startling patients. Modern Audio setup zoned public address systems for patient wards, outpatient concourses, ICUs, doctor consultation suites, and two-way nurse station talkback.",
+        "Healthcare facilities rely on round-the-clock voice clarity without shocking patients. Modern Audio set-up zonal public address systems for patient wards, hospital corridor & lobbies, ICUs, doctor consultation suites, and two-way nurse station talkback.",
       image: "/images/hospital-healthcare.jpg",
       imageAlt: "Modern healthcare facility patient reception concourse with speech-optimized public address paging network",
       href: "/solutions/hospital-public-address-system",
@@ -472,7 +472,7 @@ export const SITE_CONFIG = {
       tagline: "High-noise intelligibility, platform paging, and centralized routing",
       headline: "Industrial-grade passenger announcement systems for transport terminals and concourses.",
       description:
-        "Transit facilities present difficult sound conditions with rushing train noise, echoes, and continuous passenger flow. Modern Audio setup speech-optimized horn arrays, platform column speakers, ticket concourse paging, and centralized control desks.",
+        "Transit facilities present difficult sound conditions with rushing train noise, echoes, and continuous passenger flow. Modern Audio set-up speech-optimized horn arrays, platform column speakers, ticket concourse paging, and centralized control desks.",
       image: "/images/metro-station-concourse.jpg",
       imageAlt: "Transit metro station passenger platform and ticket concourse with noise-compensating public announcement horns",
       href: "/solutions/metro-station-announcement-system",
@@ -509,7 +509,7 @@ export const SITE_CONFIG = {
       systemScope: "Digital & Analog · Active & Passive",
       configurations: [
         "Temple prayer hall sound",
-        "Mosque speech distribution & minaret horn setups",
+        "Mosque speech distribution & minaret horn set-ups",
         "Gurdwara & Langar hall audio",
         "Church sanctuary sound",
         "Satsang Bhawan gathering audio",
@@ -529,25 +529,25 @@ export const SITE_CONFIG = {
       id: "restaurants-cafes",
       slug: "restaurant-cafe-kitchen-talkback-system",
       label: "Restaurants, Cafés & Lounges",
-      tagline: "Dining ambiance, live DJ setups, and dedicated kitchen talkback",
+      tagline: "Dining ambiance, live DJ set-ups, and dedicated kitchen talkback",
       headline: "Commercial sound tailored for hospitality dining, lounge entertainment, and service operations.",
       description:
-        "Hospitality venues combine front-of-house atmosphere with back-of-house coordination. For upscale dining restaurants, restro-bars, and lounges across Delhi, NCR & Pan India, Modern Audio coordinates ambient dining sound, live stage DJ setups, Pioneer Pitch Controls, snake cabling, and dedicated kitchen talkback systems.",
+        "Hospitality venues combine front-of-house atmosphere with back-of-house coordination. For upscale dining restaurants, restro-bars, and lounges across Delhi, NCR & Pan India, Modern Audio coordinates ambient dining sound, live stage DJ set-ups, Pioneer Pitch Controls, snake cabling, and dedicated kitchen talkback systems.",
       image: "/images/restaurant-hospitality.jpg",
       imageAlt: "Bustling restaurant dining hall with zoned ambient acoustic speakers and commercial kitchen talkback intercom",
       href: "/solutions/restaurant-cafe-kitchen-talkback-system",
       systemScope: "Digital & Analog · Active & Passive",
       configurations: [
-        "Kitchen talkback sound system setups",
+        "Kitchen talkback sound system set-ups",
         "Dining ambient speaker zoning",
-        "Live-stage DJ setups",
-        "Pioneer Pitch Controls setups",
-        "Snake cable setups",
+        "Live-stage DJ set-ups",
+        "Pioneer Pitch Controls set-ups",
+        "Snake cable set-ups",
       ],
       relatedSlugs: ["hotel-banquet-audio-systems", "nightclub-dj-line-array-systems", "shopping-mall-public-address-system"],
       metaTitle: "Restaurant, Café & Kitchen Talkback Audio Delhi | Modern Audio Co.",
       metaDescription:
-        "Ambient dining speaker zoning, live DJ audio setups, and dedicated two-way commercial kitchen talkback intercoms for restaurants across Delhi, NCR & Pan India.",
+        "Ambient dining speaker zoning, live DJ audio set-ups, and dedicated two-way commercial kitchen talkback intercoms for restaurants across Delhi, NCR & Pan India.",
       faqs: [
         {
           q: "What is a commercial kitchen talkback system and why is it necessary?",
@@ -568,11 +568,11 @@ export const SITE_CONFIG = {
       href: "/solutions/nightclub-dj-line-array-systems",
       systemScope: "Digital & Analog · Active & Passive",
       configurations: [
-        "Line array setups",
-        "Live-stage DJ setups",
-        "Pioneer Pitch Controls setups",
-        "Snake cable setups",
-        "High-output active/passive speaker setups",
+        "Line array set-ups",
+        "Live-stage DJ set-ups",
+        "Pioneer Pitch Controls set-ups",
+        "Snake cable set-ups",
+        "High-output active/passive speaker set-ups",
       ],
       relatedSlugs: ["restaurant-cafe-kitchen-talkback-system", "auditorium-sound-system-delhi", "hotel-banquet-audio-systems"],
       metaTitle: "Nightclub & DJ Line Array Sound Systems Delhi | Modern Audio Co.",
@@ -592,7 +592,7 @@ export const SITE_CONFIG = {
       tagline: "Clear, considerate sound for apartment societies, clubhouses and community spaces.",
       headline: "Clear, considerate sound for apartment societies, clubhouses and community spaces.",
       description:
-        "Residential communities need sound that serves everyone without disturbing neighbours. Modern Audio customises audio for clubhouses, community halls and common areas, including speech systems for society meetings and events, background music zones and announcement setups, planned around the layout and noise sensitivity of each society.",
+        "Residential communities need sound that serves everyone without disturbing neighbours. Modern Audio customises audio for clubhouses, community halls and common areas, including speech systems for society meetings and events, background music zones and announcement set-ups, planned around the layout and noise sensitivity of each society.",
       image: "/images/space-community.jpg",
       imageAlt: "Residential society clubhouse and community hall with zoned sound system",
       href: "/solutions/residential-societies",
@@ -601,8 +601,8 @@ export const SITE_CONFIG = {
         "Clubhouse & community hall sound",
         "Zonal background music",
         "Announcement & public address",
-        "Wireless microphone setups",
-        "Outdoor speaker setups",
+        "Wireless microphone set-ups",
+        "Outdoor speaker set-ups",
       ],
       relatedSlugs: ["social-clubs", "schools-colleges", "hotels"],
       metaTitle: "Residential Society Sound Systems | Modern Audio Co.",
@@ -619,29 +619,29 @@ export const SITE_CONFIG = {
       id: "social-clubs",
       slug: "social-clubs",
       label: "Social Clubs",
-      tagline: "Versatile sound for social clubs, event halls and member functions.",
-      headline: "Versatile sound for social clubs, event halls and member functions.",
+      tagline: "An all-purpose sound for social clubs, event halls and member functions.",
+      headline: "An all-purpose sound for social clubs, event halls and member functions.",
       description:
-        "Social clubs host everything from quiet dining to live music, speeches and celebrations. Modern Audio customises sound for club halls, bars, lounges and event spaces, combining ambient zones, wireless microphones, mixing and DJ or live-stage setups where needed.",
+        "Social clubs host everything from quiet dining to live music, speeches and celebrations. Modern Audio customises sound for club halls, bars, lounges and event spaces, combining ambient zones, wireless microphones, mixing and DJ or live-stage set-ups where needed.",
       image: "/images/hotel-conference.jpg",
-      imageAlt: "Social club banquet hall and lounge with versatile sound setup",
+      imageAlt: "Social club banquet hall and lounge with versatile sound set-up",
       href: "/solutions/social-clubs",
       systemScope: "Digital & Analog · Active & Passive",
       configurations: [
-        "Ambient & zonal speaker setups",
-        "Wireless & wired microphone setups",
-        "Mixing console setups",
-        "Live-stage DJ setups",
-        "Stage monitor setups",
+        "Ambient & zonal speaker set-ups",
+        "Wireless & wired microphone set-ups",
+        "Mixing console set-ups",
+        "Live-stage DJ set-ups",
+        "Stage monitor set-ups",
       ],
       relatedSlugs: ["residential-societies", "restaurants-cafes", "discotheques-nightlife"],
       metaTitle: "Social Club & Event Hall Audio Systems | Modern Audio Co.",
       metaDescription:
-        "Custom sound systems for social clubs, event halls and member functions across Delhi, NCR & Pan India. Ambient dining to live DJ and stage setups.",
+        "Custom sound systems for social clubs, event halls and member functions across Delhi, NCR & Pan India. Ambient dining to live DJ and stage set-ups.",
       faqs: [
         {
           q: "Can a single club sound system handle both background music and live events?",
-          a: "Yes. We coordinate multi-zone routing and versatile mixer setups that allow quiet ambient background music during daytime dining and higher output for evening events or live music.",
+          a: "Yes. We coordinate multi-zone routing and versatile mixer set-ups that allow quiet ambient background music during daytime dining and higher output for evening events or live music.",
         },
       ],
     },
@@ -659,9 +659,9 @@ export const SITE_CONFIG = {
       systemScope: "Digital & Analog · Active & Passive",
       configurations: [
         "Wide-area public address",
-        "Outdoor speaker setups",
+        "Outdoor speaker set-ups",
         "Zonal audio distribution",
-        "Stage & show audio setups",
+        "Stage & show audio set-ups",
         "Portable sound systems",
       ],
       relatedSlugs: ["outdoor-stadiums", "shopping-malls", "metro-stations"],
@@ -682,17 +682,17 @@ export const SITE_CONFIG = {
       tagline: "High-output, wide-coverage sound for open-air stadiums and grounds.",
       headline: "High-output, wide-coverage sound for open-air stadiums and grounds.",
       description:
-        "Open-air stadiums need powerful, evenly distributed sound for announcements, commentary and live events across large seating and playing areas. Modern Audio customises outdoor speaker coverage, high-output amplification, line array setups and microphone and mixer systems around the layout of the ground.",
+        "Open-air stadiums need powerful, evenly distributed sound for announcements, commentary and live events across large seating and playing areas. Modern Audio customises outdoor speaker coverage, high-output amplification, line array set-ups and microphone and mixer systems around the layout of the ground.",
       image: "/images/event-public-space.jpg",
       imageAlt: "Open-air outdoor stadium with high-output sound system and line arrays",
       href: "/solutions/outdoor-stadiums",
       systemScope: "Digital & Analog · Active & Passive",
       configurations: [
-        "Line array setups",
-        "High-output active/passive speaker setups",
+        "Line array set-ups",
+        "High-output active/passive speaker set-ups",
         "Multi-channel power amplification",
         "Commentary & announcement microphones",
-        "Mixing console setups",
+        "Mixing console set-ups",
       ],
       relatedSlugs: ["theme-parks", "auditoriums", "discotheques-nightlife"],
       metaTitle: "Outdoor Stadium Sound Systems | Modern Audio Co.",
@@ -727,7 +727,7 @@ export const SITE_CONFIG = {
       relatedSlugs: ["discotheques-nightlife", "restaurants-cafes", "social-clubs"],
       metaTitle: "Gym & Fitness Center Sound Systems | Modern Audio Co.",
       metaDescription:
-        "High-energy, multi-zone commercial audio setups, wireless instructor headsets, and ceiling speakers for gyms and fitness centers across Delhi, NCR & Pan India.",
+        "High-energy, multi-zone commercial audio set-ups, wireless instructor headsets, and ceiling speakers for gyms and fitness centers across Delhi, NCR & Pan India.",
       faqs: [
         {
           q: "Can workout areas and reception play different music at different volumes?",
@@ -787,7 +787,7 @@ export const SITE_CONFIG = {
       title: "Requirement Check",
       tagline: "We understand your space, your audience and your needs.",
       summary:
-        "Before proposing equipment, we check your room size, venue acoustics, layout plan, your prupose(speech, background music, live performance, or two-way talkback) and your audience plan.",
+        "Before proposing equipment, we check your room size, venue acoustics, layout plan, your prupose(speech, background music, live performance, or two-way talkback) and your audience.",
       details: [
         "Venue type & room size review",
         "Main purpose (speech, broadcast, live performance, talkback)",
@@ -798,13 +798,13 @@ export const SITE_CONFIG = {
     {
       step: "02",
       title: "System Set-up",
-      tagline: "We choose the right balanced sound system setup for you.",
+      tagline: "We choose the right balanced sound system set-up for you.",
       summary:
-        "We plan speaker placement (wall, ceiling, or floor), amplifier channel counts, active vs passive options, microphone setups, and cabling requirements suited to your layout.",
+        "We plan speaker placement (wall, ceiling, or floor), amplifier channel counts, active vs passive options, microphone set-ups, and cabling requirements suited to your layout.",
       details: [
         "Loudspeaker type & placement plan",
         "Digital vs analog 'mixer & processor' matching",
-        "Cabling, zonal works & talkback connector setups",
+        "Cabling, zonal works & talkback connector set-ups",
       ],
       image: "/images/audio-console-detail.jpg",
     },
@@ -823,10 +823,10 @@ export const SITE_CONFIG = {
     },
     {
       step: "04",
-      title: "Delivery & Setup",
-      tagline: "Coordinate delivery and system setup as applicable.",
+      title: "Delivery & Set-up",
+      tagline: "We handle delivery and system setup.",
       summary:
-        "We coordinate equipment logistics and on-site setup as appropriate to the project requirement, ensuring correct cable routing, secure speaker mounting, and proper signal connections.",
+        "We coordinate equipment logistics and on-site set-up as appropriate to the project requirement, ensuring correct cable routing, secure speaker mounting, and proper signal connections.",
       details: [
         "Scheduled delivery coordination",
         "Physical speaker mounting & placement",
@@ -839,11 +839,11 @@ export const SITE_CONFIG = {
       title: "Handover & Support",
       tagline: "Conduct testing, operational walkthrough, and after-sales support.",
       summary:
-        "Following setup, we conduct functional listening and level checks across all zones, and provide clear orientation so your team feels comfortable operating the system.",
+        "Following set-up, we conduct functional listening and level checks across all zones, and provide clear orientation so your team feels comfortable operating the system.",
       details: [
         "Channel gain & level check",
         "Operator walkthrough & operational guidance",
-        "Post-setup coordination and after-sales support",
+        "Post-set-up coordination and after-sales support",
       ],
       image: "/images/hd-audio-equipment.jpg",
     },
@@ -853,15 +853,15 @@ export const SITE_CONFIG = {
   faqs: [
     {
       q: "What types of audio products does Modern Audio deal in?",
-      a: "Under our professional audio portfolio, we supply both digital and analog equipment including power amplifiers (single to multiple channels), speakers (indoor and outdoor, active and passive, wall, ceiling, and floor-mounted), wired and wireless microphones, sound mixers with echo/delay/reverb, sound processors with feedback destroyers, portable sound systems with long battery life, line array setups, DJ equipment with pitch controls, kitchen talkback sound systems, and professional speaker and snake cables.",
+      a: "Under our professional audio portfolio, we supply both digital and analog equipment including power amplifiers (single to multiple channels), speakers (indoor and outdoor, active and passive, wall, ceiling, and floor-mounted), wired and wireless microphones, sound mixers with echo/delay/reverb, sound processors with feedback destroyers, portable sound systems with long battery life, line array set-ups, DJ equipment with pitch controls, kitchen talkback sound systems, and professional speaker and snake cables.",
     },
     {
-      q: "Can Modern Audio handle complete system setups for different institutions?",
-      a: "Yes. We configure specialized setups for schools, colleges, auditoriums, hotels, shopping malls, hospitals, metro stations, religious places (temples, mosques, gurdwaras, churches, satsang bhawans), restaurants, cafés, discotheques, residential societies, social clubs, theme parks and outdoor stadiums. Every configuration is planned around the venue's specific layout and functional needs.",
+      q: "Can Modern Audio handle complete system set-ups for different institutions?",
+      a: "Yes. We configure specialized set-ups for schools, colleges, auditoriums, hotels, shopping malls, hospitals, metro stations, religious places (temples, mosques, gurdwaras, churches, satsang bhawans), restaurants, cafés, discotheques, residential societies, social clubs, theme parks and outdoor stadiums. Every configuration is planned around the venue's specific layout and functional needs.",
     },
     {
       q: "Do you customise sound for other kinds of venues?",
-      a: "Yes. Besides the venues listed on this site, we customise sound for residential societies, social clubs, cafés, restaurants, discotheques, theme parks, outdoor stadiums and other spaces. Tell us about your space and we will work out the right setup.",
+      a: "Yes. Besides the venues listed on this site, we customise sound for residential societies, social clubs, cafés, restaurants, discotheques, theme parks, outdoor stadiums and other spaces. Tell us about your space and we will work out the right set-up.",
     },
     {
       q: "What is the difference between active and passive speaker systems?",
@@ -869,15 +869,15 @@ export const SITE_CONFIG = {
     },
     {
       q: "What is a kitchen talkback system and why is it needed?",
-      a: "In commercial restaurants and hospitality venues, the kitchen talkback system is a dedicated communication setup linking culinary stations and the front-of-house service counter. It ensures loud, clear, instant communication despite ambient kitchen noise, speeding up order coordination without shouting.",
+      a: "In commercial restaurants and hospitality venues, the kitchen talkback system is a dedicated communication set-up linking culinary stations and the front-of-house service counter. It ensures loud, clear, instant communication despite ambient kitchen noise, speeding up order coordination without shouting.",
     },
     {
       q: "Does Modern Audio handle delivery and installation?",
-      a: "Delivery, installation, and physical setup are coordinated as applicable to your project requirement. Depending on the venue location and scope, we can coordinate logistics, mounting, and system setup, or supply pre-configured equipment packages for your designated engineering team.",
+      a: "Delivery, installation, and physical set-up are coordinated as applicable to your project requirement. Depending on the venue location and scope, we can coordinate logistics, mounting, and system set-up, or supply pre-configured equipment packages for your designated engineering team.",
     },
     {
       q: "Does Modern Audio provide architectural soundproofing or acoustic consultancy?",
-      a: "Modern Audio specializes in commercial audio equipment, sound system setups, and signal distribution. While our system planning considers room size and speaker placement to minimize feedback and echo through appropriate equipment (such as feedback destroyers and zoned distribution), architectural soundproofing, physical acoustic treatment, and formal acoustic engineering consultancy require separate confirmation and specialist contractors.",
+      a: "Modern Audio specializes in commercial audio equipment, sound system set-ups, and signal distribution. While our system planning considers room size and speaker placement to minimize feedback and echo through appropriate equipment (such as feedback destroyers and zoned distribution), architectural soundproofing, physical acoustic treatment, and formal acoustic engineering consultancy require separate confirmation and specialist contractors.",
     },
     {
       q: "What information should I share when requesting an initial quotation?",

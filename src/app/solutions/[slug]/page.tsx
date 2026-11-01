@@ -502,7 +502,7 @@ export default async function VenuePage({ params }: PageProps) {
                     <div style={{ position: "relative", height: "190px" }}>
                       <Image
                         src={rel.image}
-                        alt={rel.imageAlt || `${rel.label} audio setup in Delhi, NCR & Pan India`}
+                        alt={rel.imageAlt || `${rel.label} audio set-up in Delhi, NCR & Pan India`}
                         fill
                         sizes="(max-width: 768px) 100vw, 33vw"
                         style={{ objectFit: "cover" }}

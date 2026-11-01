@@ -635,7 +635,7 @@ export default function EquipmentPortfolioSection() {
               }}
               onClick={() => trackEvent("hero_cta_click", { source: `equipment_mobile_${current.id}` })}
             >
-              <span>Enquire Equipment Setup</span>
+              <span>Enquire Equipment Set-up</span>
               <ArrowUpRight size={15} />
             </NextLink>
 

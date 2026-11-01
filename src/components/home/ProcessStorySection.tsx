@@ -99,7 +99,7 @@ export default function ProcessStorySection() {
               color: "var(--text-secondary, #57534E)",
             }}
           >
-            We remove the guesswork from audio planning, We make it simple. Every project follows a simple five-stage steps, your space built around.
+            We remove the guesswork from audio planning, We make it simple. Every project follows a simple five-stage steps, built around your space.
           </p>
         </div>
 

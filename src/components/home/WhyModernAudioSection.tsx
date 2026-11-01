@@ -20,9 +20,9 @@ const VALUES: CoreValue[] = [
       "Balanced sound systems engineered for clear speech and rich music.",
   },
   {
-    title: "Expert Setup Team",
+    title: "Expert Set-up Team",
     description:
-      "Experienced technicians handeling speaker setup, wiring, gain levels, and signal tuning.",
+      "Experienced technicians handling speaker set-up, wiring, gain levels, and signal tuning.",
   },
   {
     title: "Transparent Pricing",
@@ -40,14 +40,14 @@ const VALUES: CoreValue[] = [
       "System planning matched to your room dimensions, venue layout, and functional needs.",
   },
   {
-    title: "On-Time Delivery & Setup",
+    title: "On-Time Delivery & Set-up",
     description:
       "Project timely coordinated around your schedule and handover deadlines.",
   },
   {
     title: "After-Sales Support",
     description:
-      "Operational guidance, operator training, and full technical support after setup.",
+      "Operational guidance, operator training, and full technical support after set-up.",
   },
 ];
 

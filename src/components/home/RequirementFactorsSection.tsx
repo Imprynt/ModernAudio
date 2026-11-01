@@ -65,11 +65,11 @@ export default function RequirementFactorsSection() {
       num: "01",
       title: "The Type of Venue",
       tag: "VENUE ARCHITECTURE",
-      detail: "Whether an educational auditorium, classroom, shopping mall, hospital, metro station, prayer hall, hotel or restaurant. Each demands a clear, different sound setup.",
+      detail: "Whether an educational auditorium, classroom, shopping mall, hospital, metro station, prayer hall, hotel or restaurant. Each demands a clear, different sound set-up.",
     },
     {
       num: "02",
-      title: "Digital vs Analog Setup",
+      title: "Digital vs Analog Set-up",
       tag: "SIGNAL TOPOLOGY",
       detail: "Matching digital or analog power amplifiers, mixing consoles with echo/delay/reverb, and sound processors with feedback destroyers to your daily workflow.",
     },
@@ -93,7 +93,7 @@ export default function RequirementFactorsSection() {
     },
     {
       num: "06",
-      title: "Microphone & Cabling Setup",
+      title: "Microphone & Cabling Set-up",
       tag: "WIRING & CONNECTIVITY",
       detail: "Specifying handhelds, lapels, headsets, tabletop conference arrays, stage microphones, heavy-duty speaker wiring, snake cables, and HD connection links.",
     },

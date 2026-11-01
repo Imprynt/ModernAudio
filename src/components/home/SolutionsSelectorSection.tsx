@@ -214,7 +214,7 @@ export default function SolutionsSelectorSection() {
               marginBottom: "1.25rem",
             }}
           >
-            Spaces We Setup Audio Systems For.
+            Spaces We Set-up Audio Systems For.
           </h2>
 
           <p
@@ -224,7 +224,7 @@ export default function SolutionsSelectorSection() {
               color: "var(--text-secondary, #57534E)",
             }}
           >
-            Every institutional and commercial venue, has different functional demands, explore our audio systems, venue, configurations, across all types of venues.
+            Every institutional and commercial venue, has different functional demands. Explore our audio systems venue configurations across all types of venues.
           </p>
         </div>
 
@@ -531,7 +531,7 @@ export default function SolutionsSelectorSection() {
               <Image
                 key={activeSpace.image}
                 src={activeSpace.image}
-                alt={activeSpace.imageAlt || `${activeSpace.label} commercial sound setup in Delhi, NCR & Pan India`}
+                alt={activeSpace.imageAlt || `${activeSpace.label} commercial sound set-up in Delhi, NCR & Pan India`}
                 fill
                 sizes="(max-width: 1024px) 100vw, 60vw"
                 className="cinematic-image-reveal"
@@ -643,7 +643,7 @@ export default function SolutionsSelectorSection() {
               <Image
                 key={activeSpace.image}
                 src={activeSpace.image}
-                alt={activeSpace.imageAlt || `${activeSpace.label} commercial sound setup in Delhi, NCR & Pan India`}
+                alt={activeSpace.imageAlt || `${activeSpace.label} commercial sound set-up in Delhi, NCR & Pan India`}
                 fill
                 sizes="100vw"
                 style={{

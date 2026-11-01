@@ -95,7 +95,7 @@ export default function ContactPage() {
                   color: "#CCCCCC",
                 }}
               >
-                Whether you have an upcoming project, are outfitting a new auditorium or lecture hall, or simply need clarity on what your venue requires, tell us about your space.
+                Whether you have an upcoming project, or setting-up a new auditorium or lecture hall, or simply need clarity on what your venue requires, tell us about your space.
               </p>
             </div>
           </div>
@@ -125,11 +125,11 @@ export default function ContactPage() {
                       marginBottom: "1.25rem",
                     }}
                   >
-                    Chandni Chowk Facility
+                    From The Heart Of Delhi.
                   </h2>
 
                   <p style={{ fontSize: "1rem", color: "#A5A5A5", lineHeight: 1.65, marginBottom: "2rem" }}>
-                    Modern Audio Company Private Limited is anchored in the historic audio trade center of Old Delhi. We coordinate system planning, equipment sourcing, consultation, and delivery from our Chandni Chowk base, primarily serving institutional, hospitality, and commercial clients across Delhi, NCR & Pan India.
+                    Modern Audio Company Private Limited is born in the historic audio trade center of Old Delhi. We coordinate system planning, equipment sourcing, consultation, and delivery from our verified network, primarily serving institutional, hospitality, and commercial clients across Delhi, NCR & Pan India.
                   </p>
 
                   {/* Physical Address Block */}

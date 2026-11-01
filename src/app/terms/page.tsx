@@ -77,7 +77,7 @@ export default function TermsPage() {
                 3. Scope of Supply vs. Architectural Treatment
               </h2>
               <p>
-                Modern Audio Co. specializes in professional audio hardware supply, signal distribution, power amplification, loudspeaker placement, and setup coordination. Unless explicitly agreed in writing under a separate commercial agreement, our services do not include civil construction, architectural wall soundproofing, structural acoustic treatment, or interior false-ceiling modifications.
+                Modern Audio Co. specializes in professional audio hardware supply, signal distribution, power amplification, loudspeaker placement, and set-up coordination. Unless explicitly agreed in writing under a separate commercial agreement, our services do not include civil construction, architectural wall soundproofing, structural acoustic treatment, or interior false-ceiling modifications.
               </p>
             </section>
 
