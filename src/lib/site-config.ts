@@ -186,7 +186,7 @@ export const SITE_CONFIG = {
       id: "amplifiers",
       name: "Amplifiers",
       scope: "Digital & Analog",
-      image: "/images/equipment-amplifiers.jpg",
+      image: "/images/equipment-amplifiers-v2.jpg",
       imageAlt: "Multi-channel commercial power amplifiers and digital distribution equipment",
       characteristics: ["Single-channel through multiple-channel inputs and outputs", "Commercial installation grade"],
       description:
@@ -279,7 +279,7 @@ export const SITE_CONFIG = {
       id: "kitchen-talkback",
       name: "Talkback Systems",
       scope: "Dedicated Commercial Voice Set-up",
-      image: "/images/equipment-kitchen-talkback.jpg",
+      image: "/images/equipment-kitchen-talkback-v2.jpg",
       imageAlt: "Two-way commercial kitchen talkback intercom station for restaurants and hotels",
       characteristics: ["Two-way service talkback", "High-noise station clarity", "Durable interface stations"],
       description:
@@ -382,7 +382,7 @@ export const SITE_CONFIG = {
       headline: "Refined sound systems for conference rooms, banquet halls, and hotel reception areas, garden areas, pool area, outdoor party areas.",
       description:
         "Hospitality venues balance speech clarity for corporate meetings with ambient distribution for social gatherings. Modern Audio coordinates flush ceiling speakers, wall-mount enclosures, conference tabletop microphones, lapel packs, and zonal volume controls for hotels across Delhi, NCR & Pan India.",
-      image: "/images/hotel-conference.jpg",
+      image: "/images/hotel-conference-v2.jpg",
       imageAlt: "Hotel conference and banquet hall in Delhi, NCR & Pan India featuring flush-mounted ceiling speakers and presentation audio",
       href: "/solutions/hotel-banquet-audio-systems",
       systemScope: "Active & Passive · Digital & Analog",
@@ -533,7 +533,7 @@ export const SITE_CONFIG = {
       headline: "Commercial sound tailored for hospitality dining, lounge entertainment, and service operations.",
       description:
         "Hospitality venues combine front-of-house atmosphere with back-of-house coordination. For upscale dining restaurants, restro-bars, and lounges across Delhi, NCR & Pan India, Modern Audio coordinates ambient dining sound, live stage DJ set-ups, Pioneer Pitch Controls, snake cabling, and dedicated kitchen talkback systems.",
-      image: "/images/restaurant-hospitality.jpg",
+      image: "/images/restaurant-hospitality-v2.jpg",
       imageAlt: "Bustling restaurant dining hall with zoned ambient acoustic speakers and commercial kitchen talkback intercom",
       href: "/solutions/restaurant-cafe-kitchen-talkback-system",
       systemScope: "Digital & Analog · Active & Passive",
@@ -563,7 +563,7 @@ export const SITE_CONFIG = {
       headline: "Dynamic live audio systems for nightclubs, performance lounges, and live-stage venues.",
       description:
         "High-energy live venues require powerful, disciplined sound. For nightclubs, discotheques, and performance lounges across Delhi, NCR & Pan India, Modern Audio coordinates curved line array clusters, live-stage DJ consoles, Pioneer Pitch Controls, multicore snake cabling, and multi-channel power amplification.",
-      image: "/images/lounge-discotheque.jpg",
+      image: "/images/lounge-discotheque-v2.jpg",
       imageAlt: "High-energy nightclub dance floor with curved performance line arrays and DJ mixing consoles",
       href: "/solutions/nightclub-dj-line-array-systems",
       systemScope: "Digital & Analog · Active & Passive",
@@ -593,7 +593,7 @@ export const SITE_CONFIG = {
       headline: "Clear, considerate sound for apartment societies, clubhouses and community spaces.",
       description:
         "Residential communities need sound that serves everyone without disturbing neighbours. Modern Audio customises audio for clubhouses, community halls and common areas, including speech systems for society meetings and events, background music zones and announcement set-ups, planned around the layout and noise sensitivity of each society.",
-      image: "/images/space-community.jpg",
+      image: "/images/space-community-v2.jpg",
       imageAlt: "Residential society clubhouse and community hall with zoned sound system",
       href: "/solutions/residential-societies",
       systemScope: "Digital & Analog · Active & Passive",
@@ -623,7 +623,7 @@ export const SITE_CONFIG = {
       headline: "An all-purpose sound for social clubs, event halls and member functions.",
       description:
         "Social clubs host everything from quiet dining to live music, speeches and celebrations. Modern Audio customises sound for club halls, bars, lounges and event spaces, combining ambient zones, wireless microphones, mixing and DJ or live-stage set-ups where needed.",
-      image: "/images/hotel-conference.jpg",
+      image: "/images/hotel-conference-v2.jpg",
       imageAlt: "Social club banquet hall and lounge with versatile sound set-up",
       href: "/solutions/social-clubs",
       systemScope: "Digital & Analog · Active & Passive",
@@ -653,7 +653,7 @@ export const SITE_CONFIG = {
       headline: "Wide-area audio for parks and public attractions.",
       description:
         "Theme parks need sound that carries across large, open and busy spaces while staying clear. Modern Audio customises wide-area speaker distribution, zoned announcement and background music, and show audio for entertainment areas, planned around the park's layout and coverage needs.",
-      image: "/images/shopping-mall-atrium.jpg",
+      image: "/images/theme-parks-v2.jpg",
       imageAlt: "Open-air theme park and public attraction with wide-area audio distribution",
       href: "/solutions/theme-parks",
       systemScope: "Digital & Analog · Active & Passive",
@@ -683,7 +683,7 @@ export const SITE_CONFIG = {
       headline: "High-output, wide-coverage sound for open-air stadiums and grounds.",
       description:
         "Open-air stadiums need powerful, evenly distributed sound for announcements, commentary and live events across large seating and playing areas. Modern Audio customises outdoor speaker coverage, high-output amplification, line array set-ups and microphone and mixer systems around the layout of the ground.",
-      image: "/images/event-public-space.jpg",
+      image: "/images/outdoor-stadium.jpg",
       imageAlt: "Open-air outdoor stadium with high-output sound system and line arrays",
       href: "/solutions/outdoor-stadiums",
       systemScope: "Digital & Analog · Active & Passive",
