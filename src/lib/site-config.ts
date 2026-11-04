@@ -199,7 +199,11 @@ export const SITE_CONFIG = {
       name: "Speakers",
       scope: "Active & Passive · Outdoor & Indoor",
       image: "/images/equipment-speakers-v2.jpg",
-      imageAlt: "Wall-mounted and flush ceiling architectural speakers for institutional sound",
+      images: [
+        "/images/equipment-speakers-v2.jpg",
+        "/images/equipment-speakers-1.jpg",
+      ],
+      imageAlt: "Wall-mounted indoor architectural speakers and all-weather outdoor garden sound systems",
       characteristics: [
         "Wall-mounted speaker set-ups",
         "Ceiling-mounted speaker set-ups",
@@ -284,8 +288,9 @@ export const SITE_CONFIG = {
       images: [
         "/images/equipment-kitchen-talkback-1.jpg",
         "/images/equipment-kitchen-talkback-2.jpg",
+        "/images/equipment-kitchen-talkback.jpg",
       ],
-      imageAlt: "Two-way commercial help desk and box office counter talkback intercom system",
+      imageAlt: "Two-way commercial help desk, box office counter, and master paging talkback intercom system",
       characteristics: ["Two-way service talkback", "High-noise station clarity", "Durable interface stations"],
       description:
         "Dedicated commercial talkback sound systems designed for shopping malls, restaurants, dining facilities, schools, colleges, hospitality, kitchens, etc to ensure instant communication between 'the representative' and 'the client'.",
@@ -387,7 +392,7 @@ export const SITE_CONFIG = {
       headline: "Refined sound systems for conference rooms, banquet halls, and hotel reception areas, garden areas, pool area, outdoor party areas.",
       description:
         "Hospitality venues balance speech clarity for corporate meetings with ambient distribution for social gatherings. Modern Audio coordinates flush ceiling speakers, wall-mount enclosures, conference tabletop microphones, lapel packs, and zonal volume controls for hotels across Delhi, NCR & Pan India.",
-      image: "/images/hotel-conference-v2.jpg",
+      image: "/images/hotel-conference-v3.jpg",
       imageAlt: "Hotel conference and banquet hall in Delhi, NCR & Pan India featuring flush-mounted ceiling speakers and presentation audio",
       href: "/solutions/hotel-banquet-audio-systems",
       systemScope: "Active & Passive · Digital & Analog",
@@ -628,7 +633,7 @@ export const SITE_CONFIG = {
       headline: "An all-purpose sound for social clubs, event halls and member functions.",
       description:
         "Social clubs host everything from quiet dining to live music, speeches and celebrations. Modern Audio customises sound for club halls, bars, lounges and event spaces, combining ambient zones, wireless microphones, mixing and DJ or live-stage set-ups where needed.",
-      image: "/images/hotel-conference-v2.jpg",
+      image: "/images/hotel-conference-v3.jpg",
       imageAlt: "Social club banquet hall and lounge with versatile sound set-up",
       href: "/solutions/social-clubs",
       systemScope: "Digital & Analog · Active & Passive",

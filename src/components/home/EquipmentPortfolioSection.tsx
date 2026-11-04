@@ -1,5 +1,6 @@
 "use client";
 
+// Equipment portfolio interactive catalog with multi-image auto-carousel support
 import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import NextLink from "next/link";
