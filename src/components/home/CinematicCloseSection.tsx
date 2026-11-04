@@ -190,7 +190,7 @@ export default function CinematicCloseSection() {
               textTransform: "uppercase",
             }}
           >
-            Born in Chandni Chowk , Raised in India
+            Born in Chandni Chowk, Raised by India
           </div>
         </div>
       </div>

@@ -129,7 +129,7 @@ export default function ContactPage() {
                   </h2>
 
                   <p style={{ fontSize: "1rem", color: "#A5A5A5", lineHeight: 1.65, marginBottom: "2rem" }}>
-                    Modern Audio Company Private Limited is born in the historic audio trade center of Old Delhi. We coordinate system planning, equipment sourcing, consultation, and delivery from our verified network, primarily serving institutional, hospitality, and commercial clients across Delhi, NCR & Pan India.
+                    Modern Audio Company Private Limited is born in the historic audio trade center of Old Delhi. We coordinate system planning, equipment sourcing, consultation, and timely delivery from our verified network, primarily serving institutional, hospitality, and commercial clients across Delhi, NCR & Pan India.
                   </p>
 
                   {/* Physical Address Block */}
@@ -160,7 +160,7 @@ export default function ContactPage() {
                           PRESENCE &amp; HERITAGE
                         </span>
                         <address style={{ fontStyle: "normal", fontSize: "0.95rem", color: "#FFFFFF", lineHeight: 1.6 }}>
-                          Born in Chandni Chowk , Raised in India
+                          Born in Chandni Chowk, Raised by India
                         </address>
 
                         <div style={{ marginTop: "1.25rem", display: "flex", flexDirection: "column", gap: "0.4rem", fontSize: "0.95rem", lineHeight: 1.6 }}>

@@ -144,7 +144,7 @@ export default function CredibilitySection() {
                 marginBottom: "1.25rem",
               }}
             >
-              Born in Chandni Chowk, Raised by India.
+              Born in the heart of Delhi.
             </h3>
 
             <p
@@ -180,7 +180,7 @@ export default function CredibilitySection() {
                 Heritage &amp; Presence
               </span>
               <p style={{ fontSize: "0.95rem", color: "var(--text-primary, #1C1917)", fontWeight: 600, lineHeight: 1.5, margin: 0 }}>
-                Born in Chandni Chowk , Raised in India
+                Born in Chandni Chowk, Raised by India
               </p>
             </div>
           </div>

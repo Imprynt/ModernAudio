@@ -262,7 +262,7 @@ export default function Navbar() {
             </NextLink>
 
             <div style={{ fontSize: "0.85rem", color: "#8E8E8E", fontFamily: "var(--font-family-sans)" }}>
-              <p>Born in Chandni Chowk , Raised in India</p>
+              <p>Born in Chandni Chowk, Raised by India</p>
             </div>
           </div>
         </div>

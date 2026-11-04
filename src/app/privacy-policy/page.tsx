@@ -51,7 +51,7 @@ export default function PrivacyPolicyPage() {
           </h1>
 
           <p style={{ fontSize: "0.85rem", color: "#8E8E8E", marginBottom: "3rem" }}>
-            Last Updated: October 2026 · Modern Audio Company Private Limited (Born in Chandni Chowk, Delhi)
+            Last Updated: October 2026 · Modern Audio Company Private Limited
           </p>
 
           <div style={{ display: "flex", flexDirection: "column", gap: "2.5rem", fontSize: "0.98rem", lineHeight: 1.7, color: "#CCCCCC" }}>
@@ -127,7 +127,7 @@ export default function PrivacyPolicyPage() {
               </p>
               <div style={{ marginTop: "1rem", backgroundColor: "rgba(255, 255, 255, 0.03)", padding: "1.25rem", borderRadius: "6px", border: "1px solid rgba(255, 255, 255, 0.08)" }}>
                 <p><strong>Modern Audio Company Private Limited</strong></p>
-                <p>Born in Chandni Chowk , Raised in India</p>
+                <p>Born in Chandni Chowk, Raised by India</p>
                 <p style={{ marginTop: "0.5rem" }}>Email: <a href={`mailto:${SITE_CONFIG.contact.email}`} style={{ color: "#FFFFFF" }}>{SITE_CONFIG.contact.email}</a></p>
                 <div style={{ display: "flex", gap: "0.4rem" }}>
                   <span>Direct:</span>

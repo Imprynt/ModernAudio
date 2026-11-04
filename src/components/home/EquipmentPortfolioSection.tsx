@@ -36,6 +36,24 @@ export default function EquipmentPortfolioSection() {
 
   const equipmentList = SITE_CONFIG.equipmentTaxonomy;
   const current = equipmentList[selectedIdx];
+  const [carouselIdx, setCarouselIdx] = useState(0);
+
+  // Reset carousel index whenever the selected equipment changes
+  useEffect(() => {
+    setCarouselIdx(0);
+  }, [selectedIdx]);
+
+  // Auto carousel effect for categories with multiple images
+  useEffect(() => {
+    const images = current.images;
+    if (!images || images.length <= 1) return;
+
+    const timer = setInterval(() => {
+      setCarouselIdx((prev) => (prev + 1) % images.length);
+    }, 3500);
+
+    return () => clearInterval(timer);
+  }, [current.images, selectedIdx]);
 
   useEffect(() => {
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -186,7 +204,7 @@ export default function EquipmentPortfolioSection() {
               color: "#CCCCCC",
             }}
           >
-            Digital and analog audio sysytem supplied and planned for institutional campuses(schools,colleges,etc), commercial facilities(Offices,businesses,etc), and live sound environments(live events,shows,etc) across Delhi, NCR & Pan India.
+            Digital and analog audio system supplied and planned for institutional campuses(schools,colleges,etc), commercial facilities(Offices,businesses,etc), and live sound environments(live events,shows,etc) across Delhi, NCR & Pan India.
           </p>
         </div>
 
@@ -297,18 +315,69 @@ export default function EquipmentPortfolioSection() {
                 backgroundColor: "#080808",
               }}
             >
-              <Image
-                key={current.image}
-                src={current.image}
-                alt={current.imageAlt || `${current.name} commercial audio equipment`}
-                fill
-                sizes="(max-width: 900px) 100vw, 45vw"
-                className="cinematic-image-reveal"
-                style={{
-                  objectFit: "cover",
-                  filter: "brightness(0.92) contrast(1.05)",
-                }}
-              />
+              {(() => {
+                const imageList = current.images && current.images.length > 0 ? current.images : [current.image];
+                const activeImgSrc = imageList[carouselIdx % imageList.length] || current.image;
+                return (
+                  <>
+                    <Image
+                      key={activeImgSrc}
+                      src={activeImgSrc}
+                      alt={current.imageAlt || `${current.name} commercial audio equipment`}
+                      fill
+                      sizes="(max-width: 900px) 100vw, 45vw"
+                      className="cinematic-image-reveal"
+                      style={{
+                        objectFit: "cover",
+                        filter: "brightness(0.92) contrast(1.05)",
+                      }}
+                      priority
+                    />
+                    {imageList.length > 1 && (
+                      <div
+                        style={{
+                          position: "absolute",
+                          bottom: "12px",
+                          left: "50%",
+                          transform: "translateX(-50%)",
+                          display: "flex",
+                          gap: "6px",
+                          zIndex: 5,
+                          padding: "4px 8px",
+                          backgroundColor: "rgba(0, 0, 0, 0.55)",
+                          backdropFilter: "blur(6px)",
+                          borderRadius: "12px",
+                        }}
+                      >
+                        {imageList.map((_, dotIdx) => {
+                          const isActive = dotIdx === (carouselIdx % imageList.length);
+                          return (
+                            <button
+                              key={dotIdx}
+                              type="button"
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                setCarouselIdx(dotIdx);
+                              }}
+                              aria-label={`View image ${dotIdx + 1} of ${current.name}`}
+                              style={{
+                                width: isActive ? "18px" : "6px",
+                                height: "6px",
+                                borderRadius: "3px",
+                                backgroundColor: isActive ? "var(--accent-red)" : "rgba(255, 255, 255, 0.5)",
+                                border: "none",
+                                padding: 0,
+                                cursor: "pointer",
+                                transition: "all 0.3s ease",
+                              }}
+                            />
+                          );
+                        })}
+                      </div>
+                    )}
+                  </>
+                );
+              })()}
             </div>
 
             {/* Information */}
@@ -503,17 +572,69 @@ export default function EquipmentPortfolioSection() {
                 marginBottom: "1rem",
               }}
             >
-              <Image
-                key={current.image}
-                src={current.image}
-                alt={current.imageAlt || `${current.name} commercial audio equipment`}
-                fill
-                sizes="100vw"
-                style={{
-                  objectFit: "cover",
-                  filter: "brightness(0.92) contrast(1.05)",
-                }}
-              />
+              {(() => {
+                const imageList = current.images && current.images.length > 0 ? current.images : [current.image];
+                const activeImgSrc = imageList[carouselIdx % imageList.length] || current.image;
+                return (
+                  <>
+                    <Image
+                      key={activeImgSrc}
+                      src={activeImgSrc}
+                      alt={current.imageAlt || `${current.name} commercial audio equipment`}
+                      fill
+                      sizes="100vw"
+                      className="cinematic-image-reveal"
+                      style={{
+                        objectFit: "cover",
+                        filter: "brightness(0.92) contrast(1.05)",
+                      }}
+                      priority
+                    />
+                    {imageList.length > 1 && (
+                      <div
+                        style={{
+                          position: "absolute",
+                          bottom: "10px",
+                          left: "50%",
+                          transform: "translateX(-50%)",
+                          display: "flex",
+                          gap: "5px",
+                          zIndex: 5,
+                          padding: "3px 6px",
+                          backgroundColor: "rgba(0, 0, 0, 0.55)",
+                          backdropFilter: "blur(6px)",
+                          borderRadius: "10px",
+                        }}
+                      >
+                        {imageList.map((_, dotIdx) => {
+                          const isActive = dotIdx === (carouselIdx % imageList.length);
+                          return (
+                            <button
+                              key={dotIdx}
+                              type="button"
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                setCarouselIdx(dotIdx);
+                              }}
+                              aria-label={`View image ${dotIdx + 1} of ${current.name}`}
+                              style={{
+                                width: isActive ? "16px" : "5px",
+                                height: "5px",
+                                borderRadius: "3px",
+                                backgroundColor: isActive ? "var(--accent-red)" : "rgba(255, 255, 255, 0.5)",
+                                border: "none",
+                                padding: 0,
+                                cursor: "pointer",
+                                transition: "all 0.3s ease",
+                              }}
+                            />
+                          );
+                        })}
+                      </div>
+                    )}
+                  </>
+                );
+              })()}
               <div
                 style={{
                   position: "absolute",

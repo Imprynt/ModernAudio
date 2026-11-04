@@ -172,7 +172,7 @@ export default function Footer() {
               <MapPin size={18} style={{ color: "var(--accent-red)", flexShrink: 0, marginTop: "2px" }} />
               <div>
                 <address style={{ fontStyle: "normal", fontSize: "0.88rem", lineHeight: "1.6" }}>
-                  Born in Chandni Chowk , Raised in India
+                  Born in Chandni Chowk, Raised by India
                 </address>
                 <div style={{ marginTop: "0.75rem", display: "flex", flexDirection: "column", gap: "0.35rem" }}>
                   <a
@@ -195,6 +195,7 @@ export default function Footer() {
               </div>
             </div>
 
+            {/* Hidden for now until new address is updated
             <a
               href={SITE_CONFIG.address.mapsUrl}
               target="_blank"
@@ -215,6 +216,7 @@ export default function Footer() {
               <span>View on Google Maps</span>
               <ExternalLink size={13} />
             </a>
+            */}
 
             {/* Email */}
             {SITE_CONFIG.contact.email && (

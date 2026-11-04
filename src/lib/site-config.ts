@@ -41,6 +41,7 @@ export interface EquipmentCategory {
   description: string;
   typicalSetups: string[];
   image: string;
+  images?: string[];
   imageAlt?: string;
 }
 
@@ -197,7 +198,7 @@ export const SITE_CONFIG = {
       id: "speakers",
       name: "Speakers",
       scope: "Active & Passive · Outdoor & Indoor",
-      image: "/images/equipment-speakers.jpg",
+      image: "/images/equipment-speakers-v2.jpg",
       imageAlt: "Wall-mounted and flush ceiling architectural speakers for institutional sound",
       characteristics: [
         "Wall-mounted speaker set-ups",
@@ -279,8 +280,12 @@ export const SITE_CONFIG = {
       id: "kitchen-talkback",
       name: "Talkback Systems",
       scope: "Dedicated Commercial Voice Set-up",
-      image: "/images/equipment-kitchen-talkback-v2.jpg",
-      imageAlt: "Two-way commercial kitchen talkback intercom station for restaurants and hotels",
+      image: "/images/equipment-kitchen-talkback-1.jpg",
+      images: [
+        "/images/equipment-kitchen-talkback-1.jpg",
+        "/images/equipment-kitchen-talkback-2.jpg",
+      ],
+      imageAlt: "Two-way commercial help desk and box office counter talkback intercom system",
       characteristics: ["Two-way service talkback", "High-noise station clarity", "Durable interface stations"],
       description:
         "Dedicated commercial talkback sound systems designed for shopping malls, restaurants, dining facilities, schools, colleges, hospitality, kitchens, etc to ensure instant communication between 'the representative' and 'the client'.",
@@ -824,7 +829,7 @@ export const SITE_CONFIG = {
     {
       step: "04",
       title: "Delivery & Set-up",
-      tagline: "We handle delivery and system setup.",
+      tagline: "We handle delivery and system setup as applicable.",
       summary:
         "We coordinate equipment logistics and on-site set-up as appropriate to the project requirement, ensuring correct cable routing, secure speaker mounting, and proper signal connections.",
       details: [

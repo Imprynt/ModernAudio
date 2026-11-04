@@ -200,7 +200,7 @@ export default function NarrativeParallaxSection() {
     {
       num: "02",
       title: "Active and passive sound system set-up",
-      body: "Whether your space needs self-powered speakers or a central amplifier with passive speakers, we choose the best performance set-up for the commercial.",
+      body: "Whether your space needs self-powered speakers or a central amplifier with passive speakers, we choose the best performance set-up for the venue.",
       spec: "TOPOLOGY: ACTIVE & PASSIVE",
       badge: "POWER MATCHING",
     },
@@ -323,7 +323,7 @@ export default function NarrativeParallaxSection() {
                 marginBottom: "2.25rem",
               }}
             >
-              An auditorium, a school classroom, a hotel conference, a banquet hall, a hospital, a shopping mall, metro station, and a prayer hall, etc do not share the same audio requirements. The right solution begins with understanding the space, is where the perfect sound begins.
+              An auditorium, a school classroom, a hotel conference or a banquet hall, a hospital, a shopping mall, metro station, and a prayer hall, etc do not share the same audio requirements. Understanding the space is where the perfect sound begins.
             </p>
 
             <div
