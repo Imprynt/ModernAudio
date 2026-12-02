@@ -66,7 +66,7 @@ export const SITE_CONFIG = {
   legalName: "Modern Audio Company Private Limited",
   shortName: "Modern Audio Co.",
   acronym: "MACPL",
-  locationBadge: "Chandni Chowk, Delhi · Serving Delhi, NCR & Pan India",
+  locationBadge: "Okhla Phase 1, New Delhi · Serving Delhi, NCR & Pan India",
   primaryMarkets: ["Delhi", "NCR", "Pan India"],
 
   // Base URL resolution
@@ -76,51 +76,51 @@ export const SITE_CONFIG = {
   tagline: "Complete Audio Solutions. Designed Around Your Space.",
   promise: "You Bring The Requirement. We Handle The Audio.",
   description:
-    "Born in Chandni Chowk, Delhi, Modern Audio Company Private Limited provides complete commercial, institutional, and hospitality audio systems across Delhi, NCR & Pan India.",
+    "Born in Chandni Chowk and operating from Okhla Phase 1, New Delhi, Modern Audio Company Private Limited provides complete commercial, institutional, and hospitality audio systems across Delhi, NCR & Pan India.",
 
   // Physical & Registered Address
   address: {
-    street: "1481, Dewan Hall Road, Adjacent to Moti Cinema",
-    area: "Chandni Chowk",
-    city: "Delhi",
-    postalCode: "110006",
+    street: "8th Floor, Desk No. DRK 650, 808B, DLF Prime Tower",
+    area: "Okhla Phase 1, South East Delhi",
+    city: "New Delhi",
+    postalCode: "110020",
     state: "Delhi",
     country: "India",
     countryCode: "IN",
-    full: "1481, Dewan Hall Road, Adjacent to Moti Cinema, Chandni Chowk, Delhi 110006, India",
+    full: "8th Floor, Desk No. DRK 650, 808B, DLF Prime Tower, Okhla Phase 1, New Delhi, South East Delhi, Delhi 110020, India",
     mapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=1481+Dewan+Hall+Road+Adjacent+to+Moti+Cinema+Chandni+Chowk+Delhi+110006",
+      "https://www.google.com/maps/search/?api=1&query=DLF+Prime+Tower+Okhla+Phase+1+New+Delhi+South+East+Delhi+110020",
     geo: {
-      latitude: 28.6562,
-      longitude: 77.2315,
+      latitude: 28.5194,
+      longitude: 77.2838,
     },
     // Optional custom Google Maps embed URL
     // TODO: paste the src from Google Maps -> search the business -> Share -> Embed a map
     mapEmbedUrl: "",
     directionsUrl:
-      "https://www.google.com/maps/dir/?api=1&destination=1481%2C%20Dewan%20Hall%20Road%2C%20Adjacent%20to%20Moti%20Cinema%2C%20Chandni%20Chowk%2C%20Delhi%20110006%2C%20India",
+      "https://www.google.com/maps/dir/?api=1&destination=DLF%20Prime%20Tower%2C%20Okhla%20Phase%201%2C%20New%20Delhi%2C%20South%20East%20Delhi%2C%20Delhi%20110020%2C%20India",
   },
 
   // Contact Channels
   contact: {
-    // Primary phone: +919811675192
-    phone: "+919811675192",
-    phoneDisplay: "+91 98116 75192",
-    phoneRaw: "9811675192",
+    // Primary phone: +919899474003
+    phone: "+919899474003",
+    phoneDisplay: "+91 98994 74003",
+    phoneRaw: "9899474003",
 
-    // Secondary phone: +919899154003
-    secondaryPhone: "+919899154003",
-    secondaryPhoneDisplay: "+91 98991 54003",
-    secondaryPhoneRaw: "9899154003",
+    // Secondary phone (not used — single active phone number)
+    secondaryPhone: "",
+    secondaryPhoneDisplay: "",
+    secondaryPhoneRaw: "",
 
     // All phone numbers list
-    phones: ["+919811675192", "+919899154003"],
+    phones: ["+919899474003"],
 
-    // WhatsApp: Client confirmed "919811675192"
-    whatsappNumber: "919811675192",
-    whatsapp: "919811675192",
-    whatsappDisplay: "+91 98116 75192",
-    whatsappRaw: "919811675192",
+    // WhatsApp: "919899474003"
+    whatsappNumber: "919899474003",
+    whatsapp: "919899474003",
+    whatsappDisplay: "+91 98994 74003",
+    whatsappRaw: "919899474003",
 
     // Official email. TODO: Client to confirm primary enquiry inbox.
     email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "enquiry@modernaudioco.in",
@@ -895,7 +895,7 @@ export const SITE_CONFIG = {
     },
     {
       q: "Which areas does Modern Audio serve, and do you cover projects outside Delhi?",
-      a: "Modern Audio Company Private Limited is born in Chandni Chowk, Delhi, and serves commercial, institutional, and hospitality clients across Delhi, NCR & Pan India. Outstation and institutional projects across India are accommodated with dedicated logistics and equipment planning based on project scope.",
+      a: "Modern Audio Company Private Limited is born in Chandni Chowk with its office in Okhla Phase 1, New Delhi, and serves commercial, institutional, and hospitality clients across Delhi, NCR & Pan India. Outstation and institutional projects across India are accommodated with dedicated logistics and equipment planning based on project scope.",
     },
   ] as FAQItem[],
 };

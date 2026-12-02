@@ -240,7 +240,7 @@ Event ID: ${eventID}
     return NextResponse.json(
       {
         success: true,
-        message: "Your enquiry has been received. Our Chandni Chowk team will review your specifications.",
+        message: "Your enquiry has been received. Our New Delhi team will review your specifications.",
         enquiryId,
         eventID,
       },

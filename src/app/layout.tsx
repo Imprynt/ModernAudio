@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     "Modern Audio Company",
     "Professional Audio Delhi",
     "Auditorium sound system Delhi",
-    "Institutional audio Chandni Chowk",
+    "Institutional audio Okhla Phase 1 New Delhi",
     "Commercial audio solutions Delhi",
     "Educational audio Delhi, NCR & Pan India",
   ],

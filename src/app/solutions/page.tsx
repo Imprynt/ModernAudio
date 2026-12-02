@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     absolute: "Commercial Audio Equipment & Systems | Modern Audio Co.",
   },
   description:
-    "Sound systems for residential societies, clubs, theme parks, stadiums & commercial spaces from Modern Audio Co., Chandni Chowk, Delhi.",
+    "Sound systems for residential societies, clubs, theme parks, stadiums & commercial spaces from Modern Audio Co., Okhla Phase 1, New Delhi.",
   alternates: {
     canonical: "/solutions",
   },

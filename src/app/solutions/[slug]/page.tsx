@@ -585,7 +585,7 @@ export default async function VenuePage({ params }: PageProps) {
               </h2>
 
               <p style={{ fontSize: "1.1rem", color: "#CCCCCC", lineHeight: 1.6, marginBottom: "2.5rem" }}>
-                Tell us about your room dimensions and audio objectives. Our Chandni Chowk team will review your specifications and provide an honest configuration assessment.
+                Tell us about your room dimensions and audio objectives. Our New Delhi team will review your specifications and provide an honest configuration assessment.
               </p>
 
               <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: "1rem", flexWrap: "wrap" }}>

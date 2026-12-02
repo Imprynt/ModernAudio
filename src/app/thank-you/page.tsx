@@ -84,7 +84,7 @@ export default function ThankYouPage() {
             </h1>
 
             <p style={{ fontSize: "1.05rem", color: "#CCCCCC", lineHeight: 1.6, marginBottom: "2rem" }}>
-              Our Chandni Chowk audio engineering team has received your requirement. An audio specialist will review your space details and reach out to discuss suitable system configurations across Delhi, NCR & Pan India.
+              Our Okhla Phase 1, New Delhi audio engineering team has received your requirement. An audio specialist will review your space details and reach out to discuss suitable system configurations across Delhi, NCR &amp; Pan India.
             </p>
 
 

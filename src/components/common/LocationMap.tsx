@@ -66,7 +66,7 @@ export default function LocationMap() {
     SITE_CONFIG.address.mapEmbedUrl && SITE_CONFIG.address.mapEmbedUrl.trim().length > 0
       ? SITE_CONFIG.address.mapEmbedUrl
       : `https://www.google.com/maps?q=${encodeURIComponent(
-          "Modern Audio Company, " + SITE_CONFIG.address.full
+          "DLF Prime Tower, Okhla Phase 1, New Delhi 110020"
         )}&output=embed`;
 
   const directionsUrl =
@@ -125,7 +125,7 @@ export default function LocationMap() {
               marginBottom: "1rem",
             }}
           >
-            Find us in Chandni Chowk.
+            Find us in Okhla Phase 1.
           </h2>
 
           <p
@@ -135,7 +135,7 @@ export default function LocationMap() {
               color: "#A1A1AA",
             }}
           >
-            Our base in the heart of Old Delhi&apos;s historic audio trade centre.
+            Our office at DLF Prime Tower, Okhla Phase 1, New Delhi — serving Delhi, NCR &amp; Pan India.
           </p>
         </div>
 
@@ -157,7 +157,7 @@ export default function LocationMap() {
           >
             <iframe
               src={mapEmbedSrc}
-              title="Map showing Modern Audio Co. at Dewan Hall Road, Chandni Chowk, Delhi"
+              title="Map showing Modern Audio Co. at DLF Prime Tower, Okhla Phase 1, New Delhi"
               width="100%"
               height="100%"
               className={`location-map-iframe ${isInteracting ? "is-active" : ""}`}
@@ -259,7 +259,7 @@ export default function LocationMap() {
                         marginBottom: "0.25rem",
                       }}
                     >
-                      CHANDNI CHOWK FACILITY
+                      OKHLA PHASE 1 OFFICE
                     </span>
                     <address
                       style={{
@@ -345,7 +345,7 @@ export default function LocationMap() {
                       marginBottom: "0.25rem",
                     }}
                   >
-                    CHANDNI CHOWK FACILITY
+                    OKHLA PHASE 1 OFFICE
                   </span>
                   <address
                     style={{

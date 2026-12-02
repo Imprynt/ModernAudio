@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     absolute: "Professional Audio Systems in Delhi | Modern Audio Co.",
   },
   description:
-    "Custom sound for residential societies, clubs, theme parks, stadiums & institutions. Headquartered at Chandni Chowk, Delhi, serving Delhi, NCR & Pan India.",
+    "Custom sound for residential societies, clubs, theme parks, stadiums & institutions. Based in Okhla Phase 1, New Delhi, serving Delhi, NCR & Pan India.",
   alternates: {
     canonical: "/",
   },
@@ -82,9 +82,8 @@ export default function HomePage() {
         {/* Section 11: Final Cinematic Close */}
         <CinematicCloseSection />
 
-        {/* Section 12: Find Us Location Map - hidden temporarily
+        {/* Section 12: Find Us Location Map */}
         <LocationMap />
-        */}
       </main>
       <Footer />
     </SmoothScroll>

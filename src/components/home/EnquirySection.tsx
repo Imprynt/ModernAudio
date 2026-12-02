@@ -170,7 +170,7 @@ export default function EnquirySection({
     }
 
     if (tenDigit.length !== 10 || !/^[6-9]/.test(tenDigit)) {
-      errors.phone = "Please enter a valid 10-digit Indian mobile number (e.g. 98116 75192).";
+      errors.phone = "Please enter a valid 10-digit Indian mobile number (e.g. 98994 74003).";
     }
 
     if (!formData.spaceType) {
@@ -460,7 +460,7 @@ export default function EnquirySection({
                 aria-required="true"
                 aria-invalid={!!fieldErrors.phone}
                 aria-describedby={fieldErrors.phone ? "phone-error" : undefined}
-                placeholder="10-digit mobile (e.g. 98116 75192)"
+                placeholder="10-digit mobile (e.g. 98994 74003)"
                 value={formData.phone}
                 onChange={handleChange}
                 className={`form-input ${fieldErrors.phone ? "error" : ""}`}

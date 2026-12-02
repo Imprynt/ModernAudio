@@ -7,7 +7,7 @@ import SmoothScroll from "@/components/common/SmoothScroll";
 export const metadata: Metadata = {
   title: "Terms of Service | Modern Audio Co.",
   description:
-    "Commercial terms of service, equipment supply scope, and consultation parameters for Modern Audio Company Private Limited (Chandni Chowk, Delhi).",
+    "Commercial terms of service, equipment supply scope, and consultation parameters for Modern Audio Company Private Limited (Okhla Phase 1, New Delhi).",
   alternates: {
     canonical: "/terms",
   },
@@ -50,7 +50,7 @@ export default function TermsPage() {
           </h1>
 
           <p style={{ fontSize: "0.85rem", color: "#8E8E8E", marginBottom: "3rem" }}>
-            Last Updated: October 2026 · Modern Audio Company Private Limited (Chandni Chowk, Delhi)
+            Last Updated: October 2026 · Modern Audio Company Private Limited (Okhla Phase 1, New Delhi)
           </p>
 
           <div style={{ display: "flex", flexDirection: "column", gap: "2.5rem", fontSize: "0.98rem", lineHeight: 1.7, color: "#CCCCCC" }}>

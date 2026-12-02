@@ -9,15 +9,15 @@ import { SITE_CONFIG } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Contact Modern Audio Co. | Chandni Chowk, Delhi",
+    absolute: "Contact Modern Audio Co. | Okhla Phase 1, New Delhi",
   },
   description:
-    "Discuss your commercial or institutional audio requirement directly with Modern Audio Company Private Limited. Located at 1481 Dewan Hall Road, Chandni Chowk, Delhi.",
+    "Discuss your commercial or institutional audio requirement directly with Modern Audio Company Private Limited. Located at 8th Floor, Desk No. DRK 650, 808B, DLF Prime Tower, Okhla Phase 1, New Delhi 110020.",
   alternates: {
     canonical: "/contact",
   },
   openGraph: {
-    title: "Contact Modern Audio Co. | Chandni Chowk, Delhi",
+    title: "Contact Modern Audio Co. | Okhla Phase 1, New Delhi",
     description: "Discuss your commercial or institutional audio requirement directly with Modern Audio Co.",
     url: "/contact",
     siteName: SITE_CONFIG.name,
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
         url: "/images/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Contact Modern Audio Co. - Chandni Chowk, Delhi",
+        alt: "Contact Modern Audio Co. - Okhla Phase 1, New Delhi",
       },
     ],
   },
@@ -157,34 +157,32 @@ export default function ContactPage() {
                             marginBottom: "0.25rem",
                           }}
                         >
-                          PRESENCE &amp; HERITAGE
+                          OFFICE ADDRESS
                         </span>
                         <address style={{ fontStyle: "normal", fontSize: "0.95rem", color: "#FFFFFF", lineHeight: 1.6 }}>
-                          Born in Chandni Chowk, Raised by India
+                          {SITE_CONFIG.address.street}
+                          <br />
+                          {SITE_CONFIG.address.area}, {SITE_CONFIG.address.city} {SITE_CONFIG.address.postalCode}
+                          <br />
+                          {SITE_CONFIG.address.country}
                         </address>
+                        <p style={{ marginTop: "0.65rem", fontSize: "0.82rem", color: "#A5A5A5" }}>
+                          Born in Chandni Chowk, Raised by India
+                        </p>
 
                         <div style={{ marginTop: "1.25rem", display: "flex", flexDirection: "column", gap: "0.4rem", fontSize: "0.95rem", lineHeight: 1.6 }}>
                           <div>
                             <a
-                              href="tel:+919811675192"
+                              href={`tel:${SITE_CONFIG.contact.phone}`}
                               style={{ color: "#FFFFFF", textDecoration: "none" }}
                             >
-                              +91 98116 75192
-                            </a>
-                          </div>
-                          <div>
-                            <a
-                              href="tel:+919899154003"
-                              style={{ color: "#FFFFFF", textDecoration: "none" }}
-                            >
-                              +91 98991 54003
+                              {SITE_CONFIG.contact.phoneDisplay}
                             </a>
                           </div>
                         </div>
                       </div>
                     </div>
 
-                    {/* Hidden for now until new address is updated
                     <a
                       href={SITE_CONFIG.address.mapsUrl}
                       target="_blank"
@@ -200,7 +198,6 @@ export default function ContactPage() {
                       <span>Open Address on Google Maps</span>
                       <ExternalLink size={14} />
                     </a>
-                    */}
                   </div>
 
                   {/* Verified Communications Channels */}
@@ -261,9 +258,8 @@ export default function ContactPage() {
           </div>
         </section>
 
-        {/* Find Us Location Map - hidden temporarily
+        {/* Find Us Location Map */}
         <LocationMap />
-        */}
       </main>
       <Footer />
     </SmoothScroll>

@@ -69,7 +69,7 @@ export default function Footer() {
             {/* Year established if present */}
             {SITE_CONFIG.unconfirmed.yearEstablished && (
               <p style={{ marginTop: "1rem", fontSize: "0.8rem", color: "#8E8E8E" }}>
-                Established {SITE_CONFIG.unconfirmed.yearEstablished} · Chandni Chowk, Delhi
+                Established {SITE_CONFIG.unconfirmed.yearEstablished} · Okhla Phase 1, New Delhi
               </p>
             )}
           </div>
@@ -172,30 +172,28 @@ export default function Footer() {
               <MapPin size={18} style={{ color: "var(--accent-red)", flexShrink: 0, marginTop: "2px" }} />
               <div>
                 <address style={{ fontStyle: "normal", fontSize: "0.88rem", lineHeight: "1.6" }}>
-                  Born in Chandni Chowk, Raised by India
+                  {SITE_CONFIG.address.street}
+                  <br />
+                  {SITE_CONFIG.address.area}, {SITE_CONFIG.address.city} {SITE_CONFIG.address.postalCode}
+                  <br />
+                  {SITE_CONFIG.address.country}
                 </address>
+                <p style={{ marginTop: "0.5rem", fontSize: "0.82rem", color: "#8E8E8E", lineHeight: "1.5" }}>
+                  Born in Chandni Chowk, Raised by India
+                </p>
                 <div style={{ marginTop: "0.75rem", display: "flex", flexDirection: "column", gap: "0.35rem" }}>
                   <a
-                    href="tel:+919811675192"
+                    href={`tel:${SITE_CONFIG.contact.phone}`}
                     style={{ color: "#A5A5A5", fontSize: "0.88rem", textDecoration: "none" }}
                     onMouseEnter={(e) => (e.currentTarget.style.color = "#FFFFFF")}
                     onMouseLeave={(e) => (e.currentTarget.style.color = "#A5A5A5")}
                   >
-                    +91 98116 75192
-                  </a>
-                  <a
-                    href="tel:+919899154003"
-                    style={{ color: "#A5A5A5", fontSize: "0.88rem", textDecoration: "none" }}
-                    onMouseEnter={(e) => (e.currentTarget.style.color = "#FFFFFF")}
-                    onMouseLeave={(e) => (e.currentTarget.style.color = "#A5A5A5")}
-                  >
-                    +91 98991 54003
+                    {SITE_CONFIG.contact.phoneDisplay}
                   </a>
                 </div>
               </div>
             </div>
 
-            {/* Hidden for now until new address is updated
             <a
               href={SITE_CONFIG.address.mapsUrl}
               target="_blank"
@@ -216,7 +214,6 @@ export default function Footer() {
               <span>View on Google Maps</span>
               <ExternalLink size={13} />
             </a>
-            */}
 
             {/* Email */}
             {SITE_CONFIG.contact.email && (

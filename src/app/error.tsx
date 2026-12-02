@@ -88,7 +88,7 @@ export default function ErrorPage({
               maxWidth: "540px",
             }}
           >
-            An unexpected error occurred while loading this specification. You can retry the request or connect directly with our Chandni Chowk team.
+            An unexpected error occurred while loading this specification. You can retry the request or connect directly with our New Delhi team.
           </p>
 
           <div
